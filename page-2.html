@@ -29,7 +29,10 @@
 
 
         function setup() {
-         createCanvas(710, 400, WEBGL);
+             canvas = createCanvas(windowWidth, windowHeight, WEBGL);
+  canvas.parent("cuerpo");
+  canvas.position(0,0);
+  canvas.style('z-index','-1');
   angleMode(DEGREES);
   strokeWeight(5);
   noFill();
@@ -37,7 +40,7 @@
         }
 
         function draw() {
-            background(250, 180, 200);
+            background(200, 200, 200);
 
   // Call every frame to adjust camera based on mouse/touch
   orbitControl();
